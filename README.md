@@ -72,3 +72,7 @@ claude plugin test .
 ```
 
 Licencia MIT.
+
+---
+## Enlaces
+[[mods_claude|Mods de Claude]]
